@@ -50,17 +50,16 @@ I'm an AI-driven Data Engineer with over five years of experience supporting and
 - Worked with cross-functional teams and prepared technical documentation and RCA notes.
  
 ## 🚀 Projects
- 
-New projects are on the way.
- 
-<!-- Copy this block for each new project, then remove the comment markers.
- 
-### [Project Name](https://github.com/amaldevsofficial/REPO-NAME)
-One line on the problem it solves.
-- **Stack:** Azure Data Factory, Databricks, SQL
-- **Highlights:** What you built and the result
- 
--->
+
+### [UAE IT Job Search Agent](https://github.com/amaldevsofficial/uae-it-job-search-agent)
+A ToS-compliant AI job search agent playbook and structured dataset that discovers, filters, deduplicates, and tracks UAE IT roles (0–5 years experience) across leading GCC and global job portals.
+- **Stack:** AI Agent Playbooks, Agentic Workflows, Automation, Google Sheets, CSV, Mermaid
+- **Highlights:** Covers 6 portals (Dubizzle, Indeed UAE, Bayt, Naukrigulf, Careerjet UAE, Tanqeeb) with compliant discovery rules, scam/visa-fee and Emiratization checks, and a sample dataset of 25 deduplicated roles with transparent salary handling.
+
+### [Company Analysis Agent](https://github.com/amaldevsofficial/company-analysis-agent)
+An evidence-backed company research agent and reusable Agent Skill (`SKILL.md`) that evaluates prospective employers before applying or interviewing.
+- **Stack:** AI Agent Skills (`SKILL.md`), Agentic Workflows, Structured Research, Mermaid, Markdown
+- **Highlights:** Produces standardized briefs covering business stability, work culture & ratings, salary ranges, annual appraisal/hike cycles, GCC/UAE benefits, red flags, tailored interview questions, and source confidence levels.
  
 ## 📫 Let's Connect
  
